@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { width: 300px; margin: 0; padding: 16px; font: 13px/1.45 system-ui, sans-serif; color: #1f2937; background: #fff; }
+  h1 { font-size: 15px; margin: 0 0 6px; }
+  p { margin: 0 0 12px; color: #4b5563; }
+  label { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+  input { width: 64px; padding: 4px 6px; }
+  button { width: 100%; padding: 10px; border: 0; border-radius: 8px; background: #ec4899; color: #fff; font-weight: 600; cursor: pointer; }
+  button:disabled { opacity: .6; cursor: default; }
+  #status { margin-top: 12px; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+  <h1>Tipsy Character Exporter</h1>
+  <p>Downloads the characters you created on Tipsy (most chatted first) as a ZIP of PNG character cards, plus a Markdown summary.</p>
+  <label>Characters <input id="limit" type="number" min="1" max="200" value="20"></label>
+  <button id="go">Export</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
